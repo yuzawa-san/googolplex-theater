@@ -99,7 +99,7 @@ dependencies {
 	implementation 'org.bouncycastle:bcpkix-jdk18on:1.87'
 	implementation 'com.google.protobuf:protobuf-java:4.37.1'
 	implementation 'org.jmdns:jmdns:3.6.6'
-	implementation 'tools.jackson.dataformat:jackson-dataformat-yaml:3.3.1'
+	implementation 'tools.jackson.dataformat:jackson-dataformat-yaml'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testImplementation 'org.springframework.boot:spring-boot-starter-webflux-test'
 	testImplementation 'io.projectreactor:reactor-test'
