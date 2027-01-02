@@ -146,7 +146,7 @@ buildDeb {
 	into '/opt/googolplex-theater'
 	user = 'googolplex-theater'
 	permissionGroup = 'googolplex-theater'
-	requires("openjdk-17-jre-headless")
+	requires("default-jre-headless")
 	from("${project.buildDir}/install/googolplex-theater-boot") {
 		exclude 'conf'
 		exclude 'service'
