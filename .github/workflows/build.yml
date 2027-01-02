@@ -35,7 +35,12 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
       - name: Build with Gradle
         run: |
-          ./gradlew --no-daemon -s build
+          ./gradlew --no-daemon -s build -x spotlessCheck
+      - name: Run Spotless
+        # NOTE: spotless lint does not work in versions prior to 21
+        if: ${{ matrix.java != '17' }}
+        run: |
+          ./gradlew --no-daemon -s spotlessCheck
       - name: Upload coverage to Codecov
         # skip minimum version
         if: ${{ matrix.java != '17' }}
